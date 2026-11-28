@@ -1,6 +1,20 @@
 # The workshop. Status is one of: idea, building, shipped, ongoing, abandoned.
 # Abandoned projects are welcome - they make the list honest.
 
+- name: Mind the Jam!
+  status: shipped
+  year: 2026
+  summary: >-
+    A colour-matching traffic jam puzzle for phones, tablets and desktops. Free the vehicles from a
+    tangled car park so the passengers can board in queue order, each onto a vehicle of their own
+    colour. 32 levels, every one verified solvable, with a solver behind the hints, seasons and
+    weather that change as you go, and colours chosen to stay distinct for colour-deficient eyes.
+  links:
+    - title: Play it
+      url: https://jolyonbrown.com/bus-jam/
+    - title: Source
+      url: https://github.com/jolyonbrown/bus-jam
+
 - name: Omega Rust
   status: shipped
   year: 2026
