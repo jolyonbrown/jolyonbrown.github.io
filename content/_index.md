@@ -18,11 +18,11 @@ Recently:
 
 Tinkering:
   * Games. Omega Rust (a vector homage to the 1981 arcade game Omega
-    Race) and Blast-a-Pic (a calm bead-blasting puzzle) are both out -
-    see projects
-  * NetHack on a Commodore. The real NetHack 3.4.3, compiled from its
-    own C, now plays on a C128 (in VICE). The C64 is next; a stock C64
-    is the white whale
+    Race), Blast-a-Pic (a calm bead-blasting puzzle) and Mind the Jam!
+    (a colour-matching traffic jam puzzle) are all out - see projects
+  * NetHack for the Commodore 64. The real NetHack 3.4.3, compiled from
+    its own C, now plays on a C128 (in VICE). The C64 is next; a stock
+    C64 is the white whale
   * Trackballs. Still threatening to build my own; trying kits first
 
 Open source:
