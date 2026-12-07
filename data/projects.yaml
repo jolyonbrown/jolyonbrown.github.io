@@ -96,9 +96,9 @@
   status: shipped
   year: 2026
   summary: >-
-    Replaced the AI chatbot on my CV with a read-only MCP server. Point your own agent at it and
-    ask whatever you like - it reads the same data as this site, costs me nothing to run, and
-    there's nothing to jailbreak.
+    A read-only MCP server that comes with this site. Point your own agent at it and ask whatever
+    you like about my CV, projects and writing - it reads the same data as this site and costs me
+    nothing to run.
   links:
     - title: How to connect
       url: /cv/#ask-your-agent
