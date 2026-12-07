@@ -1,6 +1,23 @@
 # The workshop. Status is one of: idea, building, shipped, ongoing, abandoned.
 # Abandoned projects are welcome - they make the list honest.
 
+- name: Siege Mentality
+  status: shipped
+  year: 2026
+  summary: >-
+    A horde-defence game in the browser. Hold a round citadel through a hundred waves coming from
+    every side: turn the walls to aim the ballista, pour boiling oil, call down the wizard's
+    lightning and send out the riders, while your towers, archer companies and Mages' College grow
+    into an army of their own. Siege towers, wyverns and named captains come at you, and on the
+    hundredth wave the Warlord himself. Built with three.js.
+  links:
+    - title: Play it
+      url: https://jolyonbrown.com/siege-mentality/
+    - title: itch.io
+      url: https://jolyonbrown.itch.io/siege-mentality
+    - title: Source
+      url: https://github.com/jolyonbrown/siege-mentality
+
 - name: Mind the Jam!
   status: shipped
   year: 2026
@@ -12,6 +29,8 @@
   links:
     - title: Play it
       url: https://jolyonbrown.com/bus-jam/
+    - title: itch.io
+      url: https://jolyonbrown.itch.io/mind-the-jam
     - title: Source
       url: https://github.com/jolyonbrown/bus-jam
 
