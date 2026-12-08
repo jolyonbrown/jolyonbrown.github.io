@@ -10,7 +10,7 @@ Currently:
   * Moving into empirical AI safety research: monitoring and attribution
     for AI agents. First study is out - anchoring in LLM agents, run on
     point.vote (see the CV)
-  * Siege Mentality, my new game: hold a round citadel through a hundred
+  * Siege Mentality, my new game: hold your citadel against a hundred
     waves of a horde coming from every side. Play it in the browser at
     https://jolyonbrown.com/siege-mentality/
 
